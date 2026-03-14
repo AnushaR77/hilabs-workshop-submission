@@ -1,0 +1,32 @@
+{
+  "file_name": "352M97319_J619-223143_20241126.json",
+  "entity_type_error_rate": {
+    "MEDICINE": 0.7262,
+    "PROBLEM": 0.3013,
+    "PROCEDURE": 0.9935,
+    "TEST": 0.5273,
+    "VITAL_NAME": 0.1522,
+    "IMMUNIZATION": 0.0,
+    "MEDICAL_DEVICE": 0.2727,
+    "MENTAL_STATUS": 0.2222,
+    "SDOH": 0.1,
+    "SOCIAL_HISTORY": 0.0
+  },
+  "assertion_error_rate": {
+    "POSITIVE": 0.4817,
+    "NEGATIVE": 0.0119,
+    "UNCERTAIN": 0.1143
+  },
+  "temporality_error_rate": {
+    "CURRENT": 0.2291,
+    "CLINICAL_HISTORY": 0.4333,
+    "UPCOMING": 0.0,
+    "UNCERTAIN": 0.0
+  },
+  "subject_error_rate": {
+    "PATIENT": 0.0027,
+    "FAMILY_MEMBER": 0.0
+  },
+  "event_date_accuracy": 0.9873,
+  "attribute_completeness": 0.632
+}

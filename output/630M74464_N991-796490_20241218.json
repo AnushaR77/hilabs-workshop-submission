@@ -1,0 +1,32 @@
+{
+  "file_name": "630M74464_N991-796490_20241218.json",
+  "entity_type_error_rate": {
+    "MEDICINE": 0.5472,
+    "PROBLEM": 0.2431,
+    "PROCEDURE": 0.81,
+    "TEST": 0.75,
+    "VITAL_NAME": 0.3,
+    "IMMUNIZATION": 0.3333,
+    "MEDICAL_DEVICE": 0.1,
+    "MENTAL_STATUS": 0.0,
+    "SDOH": 0.0,
+    "SOCIAL_HISTORY": 0.1765
+  },
+  "assertion_error_rate": {
+    "POSITIVE": 0.4516,
+    "NEGATIVE": 0.0,
+    "UNCERTAIN": 0.5333
+  },
+  "temporality_error_rate": {
+    "CURRENT": 0.2487,
+    "CLINICAL_HISTORY": 0.3856,
+    "UPCOMING": 0.2192,
+    "UNCERTAIN": 0.0
+  },
+  "subject_error_rate": {
+    "PATIENT": 0.0616,
+    "FAMILY_MEMBER": 0.0
+  },
+  "event_date_accuracy": 0.9167,
+  "attribute_completeness": 0.6396
+}

@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+
+examples/
+workshop_test_data/
+
+# Keep generated submission artifacts tracked.
+!output/
+!output/*.json
+!output/.gitkeep
